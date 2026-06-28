@@ -1,0 +1,7 @@
+# macOS metadata
+__MACOSX/
+.DS_Store
+._*
+
+# Thumbnail caches
+Thumbs.db
